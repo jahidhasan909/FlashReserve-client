@@ -69,6 +69,9 @@ export default function App() {
         setReservation(null);
         setErrorMsg('Your hold duration (2 minutes) has expired. The seat has been released.');
         fetchState();
+        setTimeout(() => {
+          window.location.reload();
+        }, 1500);
       }
     };
 
@@ -191,6 +194,10 @@ export default function App() {
       });
 
       fetchState();
+
+      setTimeout(() => {
+        window.location.reload();
+      }, 2500);
     } catch (err) {
       setErrorMsg(err.message);
     } finally {
